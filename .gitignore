@@ -1,0 +1,28 @@
+# Operating System & Editor Files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Node & Build Caches
+node_modules/
+dist/
+.cache/
+
+# Temporary Files & Logs
+*.tmp
+*.bak
+*.log
+_pass1_temp.pdf
+temp_build/
