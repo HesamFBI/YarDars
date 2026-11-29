@@ -1,0 +1,9 @@
+Student Name: حسام عزیززاده (Hesam Azizzadeh)
+
+Student ID: 04121129705029
+
+Project Name: یاردرس (YarDars) - سامانه هوشمند مدیریت دروس، ددلاین تکالیف و پروژه‌های دانشجویی
+
+GitHub Repository: https://github.com/HesamFBI/YarDars
+
+Demo Link: https://hesamfbi.github.io/YarDars/demo/
